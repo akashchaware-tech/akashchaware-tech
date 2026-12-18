@@ -6,7 +6,7 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Aspiring+Data+Scientist;Learning+Python+%7C+SQL+%7C+Machine+Learning;Turning+Data+into+Insights" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+My+GitHub+Profile!;Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Turning+Data+into+Insights" />
 </p>
 
 <!-- PROFILE VISIT COUNTER -->
